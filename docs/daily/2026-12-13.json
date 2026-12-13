@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "checked": 2,
+    "expired": 0,
+    "not_verified": 0,
+    "pending": 0,
+    "verified": 2
+  },
+  "date": "2026-12-13",
+  "deposit": {
+    "entries": [
+      {
+        "id": "profile-5111b1a2-69cf-4f0b-9fa2-6c57d9bddfee",
+        "snapshot_access": true,
+        "sp": 1000,
+        "tick": 25
+      },
+      {
+        "id": "profile-b15ccb3d-9add-487e-9284-2899cc6c14ef",
+        "snapshot_access": true,
+        "sp": 1000,
+        "tick": 27
+      }
+    ],
+    "overflow_queued": false,
+    "sp_per_verified": 1000
+  },
+  "format": "fixnet-daily-v1",
+  "generated_at": "2026-12-13T08:43:08.323645Z",
+  "status": [
+    {
+      "day": "2026-12-13",
+      "id": "profile-5111b1a2-69cf-4f0b-9fa2-6c57d9bddfee",
+      "next_temp": {
+        "id": "profile-d0b1a4b2-33b8-4c7a-83c5-10cfee2f3fac",
+        "tick": 26
+      },
+      "outcome": "verified",
+      "reason": "already_verified",
+      "tick": 25
+    },
+    {
+      "day": "2026-12-13",
+      "id": "profile-b15ccb3d-9add-487e-9284-2899cc6c14ef",
+      "next_temp": {
+        "id": "profile-761c8d99-f7c0-468b-afd4-2e75a3c0940e",
+        "tick": 28
+      },
+      "outcome": "verified",
+      "reason": "chain_holds",
+      "tick": 27
+    }
+  ],
+  "yield": {
+    "corpus_entries_today": null,
+    "corpus_total_entries": 0,
+    "verified_today": 2,
+    "verified_total": 27
+  }
+}
