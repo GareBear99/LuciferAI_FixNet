@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "format": "fixnet-status-v1",
-  "generated_at": "2026-12-16T08:47:32.902318Z",
+  "generated_at": "2026-12-18T08:43:09.181099Z",
   "status": [
     {
       "day": "2026-11-20",
@@ -312,28 +312,50 @@
       "tick": 28
     },
     {
-      "day": "2026-12-15",
+      "day": "2026-12-17",
       "id": "profile-a4962296-44d6-44c2-8394-9867a15a1203",
       "next_temp": {
         "id": "profile-e697ea8c-c4ae-45c3-9c15-e50256424ca3",
         "tick": 30
       },
       "outcome": "verified",
-      "reason": "chain_holds",
+      "reason": "already_verified",
       "tick": 29
     },
     {
-      "day": "2026-12-16",
+      "day": "2026-12-18",
       "id": "profile-e697ea8c-c4ae-45c3-9c15-e50256424ca3",
       "next_temp": {
         "id": "profile-05ec012b-a2c9-47c7-8e99-f5d849c5ceef",
         "tick": 31
       },
       "outcome": "verified",
-      "reason": "chain_holds",
+      "reason": "already_verified",
       "tick": 30
+    },
+    {
+      "day": "2026-12-17",
+      "id": "profile-05ec012b-a2c9-47c7-8e99-f5d849c5ceef",
+      "next_temp": {
+        "id": "profile-c31addd9-d7d9-4c3a-a846-29d7dfc5b284",
+        "tick": 32
+      },
+      "outcome": "verified",
+      "reason": "chain_holds",
+      "tick": 31
+    },
+    {
+      "day": "2026-12-18",
+      "id": "profile-c31addd9-d7d9-4c3a-a846-29d7dfc5b284",
+      "next_temp": {
+        "id": "profile-915329b3-8ce3-4b4a-b451-8e03396dd9b4",
+        "tick": 33
+      },
+      "outcome": "verified",
+      "reason": "chain_holds",
+      "tick": 32
     }
   ],
-  "temps": 30,
-  "verified": 30
+  "temps": 32,
+  "verified": 32
 }
